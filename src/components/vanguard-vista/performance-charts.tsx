@@ -13,6 +13,8 @@ const chartData = [
   { year: "2022", performance: 10.2 },
   { year: "2023", performance: 18.7 },
   { year: "2024", performance: 22.4 },
+  { year: "2025", performance: 24.8 },
+  { year: "2026", performance: 27.5 },
 ];
 
 const chartConfig = {
